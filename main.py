@@ -57,7 +57,7 @@ def chat_with_ai(message, history):
 # Gradio Interface
 demo = gr.ChatInterface(
     fn=chat_with_ai,
-    title="My AI Assistant",
+    title="Manav AI Assistant",
     description="AI Chatbot powered by LangChain and Groq",
     examples=[
         "Explain Python inheritance.",
